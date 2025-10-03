@@ -9,7 +9,7 @@ import org.openqa.selenium.interactions.Actions;
 
 public class CreateContactsTest {
 	public static void main(String[] args) throws InterruptedException {
-		//open browswer
+		//open browser
 		WebDriver driver = new ChromeDriver();
 		driver.manage().window().maximize();
 		driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(15));
