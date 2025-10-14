@@ -233,4 +233,16 @@ public class WebDriverUtility {
             e.printStackTrace();
         }
     }
+
+	public void hoverOnElement(WebDriver driver,WebElement element) {
+		Actions action=new Actions(driver);
+		action.moveToElement(element).perform();
+		
+	}
+	
+	public void hoverAndClick(WebDriver driver,WebElement hoverelement ,WebElement clickElement) {
+		Actions action=new Actions(driver);
+		action.moveToElement(hoverelement).click(clickElement).build().perform();
+		
+	}
 }
